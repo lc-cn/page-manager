@@ -1,0 +1,10 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Link } from "react-router-dom";
+import { cn, Card, CardContent, CardDescription, CardHeader, CardTitle } from "@page-manager/core";
+import { DEFAULT_PAGE_MANAGER_BASE_PATH } from "@page-manager/types";
+const dashboardPath = `${DEFAULT_PAGE_MANAGER_BASE_PATH}/dashboard`;
+const linkBtn = "inline-flex h-9 shrink-0 items-center justify-center rounded-md px-4 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400 focus-visible:ring-offset-2";
+export function NotFoundPage() {
+    return (_jsx("div", { className: "flex min-h-[50vh] flex-col items-center justify-center py-12", children: _jsxs(Card, { className: "w-full max-w-md border-zinc-200/80 bg-white text-center shadow-lg shadow-zinc-900/[0.06]", children: [_jsxs(CardHeader, { className: "space-y-2 pb-2", children: [_jsx("div", { className: "mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-zinc-100 text-2xl font-bold text-zinc-400", children: "404" }), _jsx(CardTitle, { className: "text-xl font-semibold", children: "\u9875\u9762\u4E0D\u5B58\u5728" }), _jsx(CardDescription, { className: "text-sm", children: "\u8BF7\u68C0\u67E5\u5730\u5740\u662F\u5426\u6B63\u786E\uFF0C\u6216\u4ECE\u4FA7\u680F\u9009\u62E9\u5DF2\u6709\u83DC\u5355\u3002" })] }), _jsxs(CardContent, { className: "flex flex-col gap-3 sm:flex-row sm:justify-center", children: [_jsx(Link, { to: dashboardPath, className: cn(linkBtn, "bg-slate-900 text-white hover:bg-slate-800"), children: "\u8FD4\u56DE\u63A7\u5236\u53F0" }), _jsx(Link, { to: DEFAULT_PAGE_MANAGER_BASE_PATH, className: cn(linkBtn, "bg-slate-100 text-slate-900 hover:bg-slate-200"), children: "\u56DE\u5230\u6839\u8DEF\u5F84" })] })] }) }));
+}
+//# sourceMappingURL=NotFoundPage.js.map

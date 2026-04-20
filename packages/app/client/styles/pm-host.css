@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+/* 壳层：与设计变量对齐，便于宿主覆盖 */
+:root {
+  --pm-shell-sidebar: 15rem;
+  --pm-shell-accent: 99 102 241; /* indigo-500 */
+}

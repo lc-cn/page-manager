@@ -1,0 +1,1 @@
+{"version":3,"file":"esbuildLazy.js","sourceRoot":"","sources":["../../src/node/esbuildLazy.ts"],"names":[],"mappings":"AAAA,IAAI,cAAc,GAA6C,IAAI,CAAC;AAEpE,qDAAqD;AACrD,MAAM,UAAU,WAAW;IACzB,IAAI,CAAC,cAAc,EAAE,CAAC;QACpB,cAAc,GAAG,MAAM,CAAC,SAAS,CAAC,CAAC;IACrC,CAAC;IACD,OAAO,cAAc,CAAC;AACxB,CAAC"}

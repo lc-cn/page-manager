@@ -1,0 +1,3 @@
+/** 首次调用 `/esm` 或插件 dev 打包时才加载 esbuild，降低进程冷启动堆占用。 */
+export declare function loadEsbuild(): Promise<typeof import("esbuild")>;
+//# sourceMappingURL=esbuildLazy.d.ts.map

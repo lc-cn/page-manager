@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@page-manager/core": ["../core/dist/index.d.ts"],
+      "@page-manager/types": ["../types/lib/index.d.ts"]
+    },
+    "rootDir": "client",
+    "outDir": "dist",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "emitDeclarationOnly": false,
+    "noEmit": false
+  },
+  "include": ["client"]
+}

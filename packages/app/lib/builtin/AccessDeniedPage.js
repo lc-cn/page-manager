@@ -1,0 +1,6 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@page-manager/core";
+export function AccessDeniedPage() {
+    return (_jsx("div", { className: "flex min-h-[40vh] flex-col items-center justify-center py-12", children: _jsxs(Card, { className: "w-full max-w-md border-amber-200/80 bg-white text-center shadow-lg shadow-amber-900/[0.06]", children: [_jsxs(CardHeader, { className: "space-y-2", children: [_jsx("div", { className: "mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 text-lg font-bold text-amber-600", children: "!" }), _jsx(CardTitle, { className: "text-xl font-semibold", children: "\u65E0\u6743\u8BBF\u95EE" }), _jsx(CardDescription, { className: "text-sm", children: "\u5F53\u524D\u8D26\u53F7\u4E0D\u5177\u5907\u67E5\u770B\u8BE5\u9875\u6240\u9700\u6743\u9650\uFF0C\u8BF7\u8054\u7CFB\u7BA1\u7406\u5458\u3002" })] }), _jsxs(CardContent, { className: "text-xs leading-relaxed text-zinc-500", children: ["\u82E5\u4F7F\u7528\u63D2\u4EF6\u7EA7\u6743\u9650\uFF0C\u8BF7\u786E\u8BA4\u670D\u52A1\u7AEF ", _jsx("code", { className: "rounded bg-zinc-100 px-1 font-mono", children: "requiredPermissions" }), " \u4E0E\u767B\u5F55\u6001\u4E00\u81F4\u3002"] })] }) }));
+}
+//# sourceMappingURL=AccessDeniedPage.js.map

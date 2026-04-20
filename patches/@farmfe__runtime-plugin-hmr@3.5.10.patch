@@ -1,0 +1,25 @@
+diff --git a/dist/hmr-client.js b/dist/hmr-client.js
+index 1cc91b603cccd1bbaabb9e19a4d0160aebf1dacd..92b22254c5a46a5a5955b0e5120829b94fa9eabc 100644
+--- a/dist/hmr-client.js
++++ b/dist/hmr-client.js
+@@ -40,9 +40,18 @@ export class HmrClient {
+             // if (wasClean) return;
+             this.notifyListeners('vite:ws:disconnect', { webSocket: socket });
+             this.notifyListeners('farm:ws:disconnect', { webSocket: socket });
+-            logger.debug('disconnected from the server, please reload the page.');
++            // 原逻辑在每次 WS close 后无条件 `location.reload()`；与大量代理 / 动态 import 并存时
++            // WebSocket 易短暂断开，会打成整页刷新风暴（见 DevTools Network 多次 document + __hmr）。
++            // 改为在 ping 通后仅软重连；需整页恢复时请手动刷新。
++            logger.debug('disconnected from the server, attempting HMR reconnect...');
+             await waitForSuccessfulPing(socketProtocol, `${socketHostUrl}`);
+-            location.reload();
++            try {
++                this.connect();
++            }
++            catch (err) {
++                logger.debug('HMR reconnect failed, falling back to full reload.', err);
++                location.reload();
++            }
+         });
+         return socket;
+     }

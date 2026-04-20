@@ -1,0 +1,26 @@
+{
+  "name": "page-manager-web-host",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @page-manager/example-plugin build && pnpm --filter @page-manager/app build:lib && tsc -p server/tsconfig.json && concurrently -k -n tsc,node -c yellow,green \"tsc -p server/tsconfig.json -w --preserveWatchOutput\" \"node --watch-preserve-output --watch-path=./server --watch-path=./lib/index.js lib/index.js\"",
+    "build": "pnpm --filter @page-manager/example-plugin build && pnpm --filter @page-manager/app build && pnpm build:server",
+    "build:server": "tsc -p server/tsconfig.json",
+    "preview": "NODE_ENV=production pnpm build && NODE_ENV=production node lib/index.js",
+    "typecheck": "tsc -p server/tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@page-manager/example-plugin": "workspace:*",
+    "@page-manager/core": "workspace:*",
+    "@page-manager/types": "workspace:*",
+    "koa": "^2.16.2"
+  },
+  "devDependencies": {
+    "@types/koa__router": "^12.0.4",
+    "@types/koa": "^2.15.0",
+    "@types/node": "^22.15.3",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.2"
+  }
+}

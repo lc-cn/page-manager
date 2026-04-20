@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "types": ["@farmfe/core/client", "node"],
+    "rootDir": "client",
+    "outDir": "lib",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "emitDeclarationOnly": false,
+    "noEmit": false
+  },
+  "include": ["client/**/*.ts", "client/**/*.tsx"],
+  "exclude": ["client/main.tsx"]
+}

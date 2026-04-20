@@ -1,0 +1,56 @@
+{
+  "name": "@page-manager/core",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "browser": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js",
+        "default": "./dist/index.js"
+      },
+      "node": {
+        "types": "./lib/index.d.ts",
+        "import": "./lib/index.js",
+        "default": "./lib/index.js"
+      },
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "lib"],
+  "scripts": {
+    "build": "tsc -p tsconfig.client.json && tsc -p tsconfig.server.json",
+    "dev": "concurrently -n client,server -c blue,green \"tsc -p tsconfig.client.json -w\" \"tsc -p tsconfig.server.json -w\"",
+    "typecheck": "tsc -p tsconfig.client.json --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "lint": "echo \"(no lint configured)\""
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "@farmfe/core": "^1.7.11",
+    "@page-manager/types": "workspace:*",
+    "@koa/router": "^13.1.0",
+    "clsx": "^2.1.1",
+    "esbuild": "^0.25.9",
+    "koa": "^2.16.2",
+    "koa-compose": "^4.1.0",
+    "koa-static": "^5.0.0",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/koa": "^2.15.0",
+    "@types/koa-static": "^4.0.4",
+    "@types/koa__router": "^12.0.4",
+    "@types/node": "^22.15.3",
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "concurrently": "^9.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"entryStore.d.ts","sourceRoot":"","sources":["../src/entryStore.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,qBAAqB,CAAC;AAE5D,MAAM,MAAM,UAAU,GAAG;IACvB,GAAG,CAAC,KAAK,EAAE,gBAAgB,GAAG,IAAI,CAAC;IACnC,IAAI,IAAI,gBAAgB,EAAE,CAAC;CAC5B,CAAC;AAEF,wBAAgB,wBAAwB,IAAI,UAAU,CAUrD"}
