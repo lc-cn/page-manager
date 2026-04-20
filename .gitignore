@@ -7,4 +7,5 @@ apps/web/lib/
 .vite
 *.log
 coverage
+.pnpm-store
 
